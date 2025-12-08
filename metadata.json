@@ -1,0 +1,7 @@
+{
+  "name": "Royal Crown Dental Clinic",
+  "description": "A luxury 24/7 dental clinic website featuring a 3D interactive hero, multilingual support, and an AI voice receptionist.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
